@@ -14,6 +14,10 @@ Follow these steps to get started with React:
 Download and install Node.js from the official website:  
 https://nodejs.org/
 
+
+
+
+
 > Node.js includes **npm (Node Package Manager)**, which is required for React.
 
 ---
